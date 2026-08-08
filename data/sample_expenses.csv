@@ -1,0 +1,401 @@
+Date,Description,Amount,Category
+2026-08-07,PlayStation Network Store STORE,24.19,Entertainment
+2026-08-07,Lyft Ride #668,18.79,Transportation
+2026-08-07,Walgreens Health & Wellness STORE,46.9,Healthcare
+2026-08-07,Ticketmaster Concert #344,248.03,Entertainment
+2026-08-07,National Grid Natural Gas STORE,42.1,Bills & Utilities
+2026-08-06,NATIONAL GRID NATURAL GAS,89.48,Bills & Utilities
+2026-08-05,POS DEBIT - Spotify Music Premium,13.38,Entertainment
+2026-08-04,POS DEBIT - Monthly Apartment Rent Payment,944.7,Bills & Utilities
+2026-08-04,POS DEBIT - Steam Games Purchase,56.79,Entertainment
+2026-08-02,ConEdison Electric Power,128.1,Bills & Utilities
+2026-08-01,POS DEBIT - Spotify Music Premium,13.11,Entertainment
+2026-07-31,Amazon.com Purchase STORE,94.83,Shopping
+2026-07-30,BP Gas Station,51.76,Transportation
+2026-07-30,Lyft Ride #383,37.36,Transportation
+2026-07-30,POS DEBIT - ConEdison Electric Power,141.74,Bills & Utilities
+2026-07-29,National Grid Natural Gas STORE,42.82,Bills & Utilities
+2026-07-29,PlayStation Network Store,48.73,Entertainment
+2026-07-29,Amazon.com Purchase #924,79.59,Shopping
+2026-07-28,Doctor Office Visit Copay,30.98,Healthcare
+2026-07-28,MTA SUBWAY TRANSIT CARD,10.02,Transportation
+2026-07-28,LOCAL BOWLING ALLEY,42.52,Entertainment
+2026-07-27,Local Bowling Alley STORE,31.72,Entertainment
+2026-07-26,Sweetgreen Salad #270,21.28,Food & Dining
+2026-07-26,EZPASS TOLL CHARGE,18.25,Transportation
+2026-07-26,Netflix Monthly Subscription #447,17.42,Entertainment
+2026-07-26,Domino's Pizza,28.26,Food & Dining
+2026-07-26,National Grid Natural Gas STORE,119.92,Bills & Utilities
+2026-07-26,Amazon.com Purchase #499,67.25,Shopping
+2026-07-25,Uber Trip STORE,27.98,Transportation
+2026-07-25,McDonald's,10.41,Food & Dining
+2026-07-25,Lyft Ride,20.63,Transportation
+2026-07-23,Vision Care Eye Exam #435,106.64,Healthcare
+2026-07-23,POS DEBIT - Walmart Supercenter,100.54,Shopping
+2026-07-23,Amtrak Train Ticket STORE,88.03,Transportation
+2026-07-23,Ticketmaster Concert #739,200.87,Entertainment
+2026-07-22,H&M Clothing #532,61.15,Shopping
+2026-07-22,ConEdison Electric Power #169,91.93,Bills & Utilities
+2026-07-22,Amtrak Train Ticket STORE,102.98,Transportation
+2026-07-22,POS DEBIT - Amazon.com Purchase,84.23,Shopping
+2026-07-21,POS DEBIT - Walmart Supercenter,90.09,Shopping
+2026-07-20,POS DEBIT - Zara Apparel,105.92,Shopping
+2026-07-20,QUEST DIAGNOSTICS LAB,55.56,Healthcare
+2026-07-20,Disney+ Subscription STORE,13.99,Entertainment
+2026-07-20,Quest Diagnostics Lab,56.82,Healthcare
+2026-07-18,Netflix Monthly Subscription,18.37,Entertainment
+2026-07-18,POS DEBIT - Chevron Gas Station,56.74,Transportation
+2026-07-18,MONTHLY APARTMENT RENT PAYMENT,1082.62,Bills & Utilities
+2026-07-18,WHOLE FOODS MARKET,118.49,Food & Dining
+2026-07-17,BP GAS STATION,38.12,Transportation
+2026-07-17,Netflix Monthly Subscription,17.36,Entertainment
+2026-07-16,PlayStation Network Store STORE,68.24,Entertainment
+2026-07-14,Doctor Office Visit Copay STORE,27.56,Healthcare
+2026-07-14,DISNEY+ SUBSCRIPTION,13.99,Entertainment
+2026-07-13,BP Gas Station #584,42.43,Transportation
+2026-07-12,National Grid Natural Gas STORE,88.5,Bills & Utilities
+2026-07-12,AT&T Wireless Mobile Bill,108.15,Bills & Utilities
+2026-07-12,WALGREENS HEALTH & WELLNESS,30.38,Healthcare
+2026-07-11,Starbucks Coffee STORE,7.79,Food & Dining
+2026-07-11,Steam Games Purchase,39.98,Entertainment
+2026-07-11,POS DEBIT - Domino's Pizza,16.79,Food & Dining
+2026-07-11,Uber Trip,39.71,Transportation
+2026-07-11,AT&T Wireless Mobile Bill #345,57.89,Bills & Utilities
+2026-07-10,Dental Care Clinic Copay STORE,48.08,Healthcare
+2026-07-10,AT&T Wireless Mobile Bill STORE,63.92,Bills & Utilities
+2026-07-10,Vision Care Eye Exam #532,126.0,Healthcare
+2026-07-08,NIKE SHOES STORE,69.22,Shopping
+2026-07-08,Apple Store Accessories #963,72.97,Shopping
+2026-07-07,IKEA Home Goods STORE,189.02,Shopping
+2026-07-07,Hulu Streaming,14.99,Entertainment
+2026-07-07,Nike Shoes Store,70.18,Shopping
+2026-07-06,McDonald's STORE,13.26,Food & Dining
+2026-07-06,SHELL OIL STATION,62.7,Transportation
+2026-07-05,Subway Sandwiches #705,12.22,Food & Dining
+2026-07-05,Ticketmaster Concert,189.58,Entertainment
+2026-07-05,Doctor Office Visit Copay,44.6,Healthcare
+2026-07-04,Amtrak Train Ticket,78.32,Transportation
+2026-07-04,SWEETGREEN SALAD,14.25,Food & Dining
+2026-07-03,Lyft Ride STORE,16.73,Transportation
+2026-07-03,POS DEBIT - IKEA Home Goods,91.01,Shopping
+2026-07-03,eBay Online Purchase STORE,63.06,Shopping
+2026-07-03,AT&T Wireless Mobile Bill #541,80.19,Bills & Utilities
+2026-07-03,TARGET DEPARTMENT STORE,132.46,Shopping
+2026-07-01,POS DEBIT - CVS Pharmacy Store,39.83,Healthcare
+2026-07-01,Dental Care Clinic Copay #140,49.32,Healthcare
+2026-07-01,Shell Oil Station,43.91,Transportation
+2026-06-30,HULU STREAMING,14.99,Entertainment
+2026-06-30,DoorDash Food Delivery STORE,40.8,Food & Dining
+2026-06-30,City Meter Parking,6.66,Transportation
+2026-06-30,POS DEBIT - ConEdison Electric Power,129.08,Bills & Utilities
+2026-06-30,POS DEBIT - Subway Sandwiches,11.06,Food & Dining
+2026-06-30,Amazon.com Purchase #157,164.51,Shopping
+2026-06-29,POS DEBIT - EZPass Toll Charge,13.57,Transportation
+2026-06-29,Amtrak Train Ticket,64.41,Transportation
+2026-06-29,Starbucks Coffee STORE,7.94,Food & Dining
+2026-06-28,Nike Shoes Store #578,117.84,Shopping
+2026-06-27,HULU STREAMING,14.99,Entertainment
+2026-06-27,AT&T WIRELESS MOBILE BILL,55.8,Bills & Utilities
+2026-06-27,Whole Foods Market,51.19,Food & Dining
+2026-06-27,AT&T Wireless Mobile Bill #654,75.54,Bills & Utilities
+2026-06-26,MONTHLY APARTMENT RENT PAYMENT,1129.5,Bills & Utilities
+2026-06-26,POS DEBIT - Subway Sandwiches,7.46,Food & Dining
+2026-06-24,Quest Diagnostics Lab #570,42.44,Healthcare
+2026-06-24,Ticketmaster Concert #936,245.05,Entertainment
+2026-06-24,Monthly Apartment Rent Payment #891,1046.76,Bills & Utilities
+2026-06-24,City Water Utility STORE,68.83,Bills & Utilities
+2026-06-24,EBAY ONLINE PURCHASE,17.95,Shopping
+2026-06-23,POS DEBIT - Hulu Streaming,14.99,Entertainment
+2026-06-23,Local Diner & Cafe,29.49,Food & Dining
+2026-06-23,EZPass Toll Charge #140,10.99,Transportation
+2026-06-23,Apple Store Accessories #992,284.44,Shopping
+2026-06-22,POS DEBIT - Subway Sandwiches,13.34,Food & Dining
+2026-06-22,POS DEBIT - Uber Eats Order,32.57,Food & Dining
+2026-06-22,CVS Pharmacy Store,39.43,Healthcare
+2026-06-22,Quest Diagnostics Lab STORE,41.78,Healthcare
+2026-06-21,POS DEBIT - Lyft Ride,15.1,Transportation
+2026-06-21,Netflix Monthly Subscription #353,16.67,Entertainment
+2026-06-19,Walgreens Health & Wellness STORE,26.31,Healthcare
+2026-06-19,TARGET DEPARTMENT STORE,37.17,Shopping
+2026-06-19,Shell Oil Station,65.74,Transportation
+2026-06-19,Uber Trip,12.89,Transportation
+2026-06-18,POS DEBIT - Ticketmaster Concert,187.65,Entertainment
+2026-06-17,Uber Eats Order,18.53,Food & Dining
+2026-06-16,Doctor Office Visit Copay,25.28,Healthcare
+2026-06-16,Auto Repair Shop STORE,166.27,Transportation
+2026-06-15,BP Gas Station #442,46.88,Transportation
+2026-06-15,Comcast Xfinity Internet #582,81.43,Bills & Utilities
+2026-06-15,Shell Oil Station #449,53.09,Transportation
+2026-06-13,Chevron Gas Station STORE,61.72,Transportation
+2026-06-11,eBay Online Purchase,64.89,Shopping
+2026-06-11,STATE FARM CAR INSURANCE,147.61,Bills & Utilities
+2026-06-11,Comcast Xfinity Internet STORE,81.48,Bills & Utilities
+2026-06-10,Nike Shoes Store STORE,159.78,Shopping
+2026-06-10,POS DEBIT - Amazon.com Purchase,146.5,Shopping
+2026-06-10,H&M Clothing #284,63.79,Shopping
+2026-06-10,POS DEBIT - PlayStation Network Store,52.79,Entertainment
+2026-06-09,Local Bowling Alley STORE,19.58,Entertainment
+2026-06-09,Starbucks Coffee,13.04,Food & Dining
+2026-06-09,Whole Foods Market #349,49.59,Food & Dining
+2026-06-08,VISION CARE EYE EXAM,82.71,Healthcare
+2026-06-08,CVS PHARMACY STORE,26.74,Healthcare
+2026-06-07,Vision Care Eye Exam STORE,93.4,Healthcare
+2026-06-07,Hulu Streaming #327,14.99,Entertainment
+2026-06-06,Ticketmaster Concert STORE,141.95,Entertainment
+2026-06-06,Nike Shoes Store STORE,97.7,Shopping
+2026-06-06,STEAM GAMES PURCHASE,27.7,Entertainment
+2026-06-06,POS DEBIT - H&M Clothing,63.05,Shopping
+2026-06-06,National Grid Natural Gas #875,118.58,Bills & Utilities
+2026-06-06,PlayStation Network Store,62.4,Entertainment
+2026-06-04,CVS Pharmacy Store #374,9.52,Healthcare
+2026-06-04,Vision Care Eye Exam,57.71,Healthcare
+2026-06-04,Comcast Xfinity Internet,82.39,Bills & Utilities
+2026-06-03,Apple Store Accessories,255.62,Shopping
+2026-06-03,Starbucks Coffee,7.32,Food & Dining
+2026-06-02,Chevron Gas Station STORE,29.65,Transportation
+2026-06-02,POS DEBIT - Zara Apparel,85.19,Shopping
+2026-06-02,DOCTOR OFFICE VISIT COPAY,43.3,Healthcare
+2026-05-31,Auto Repair Shop #933,277.77,Transportation
+2026-05-31,BP Gas Station #952,25.56,Transportation
+2026-05-31,Monthly Apartment Rent Payment #519,1316.53,Bills & Utilities
+2026-05-31,CVS Pharmacy Store STORE,19.96,Healthcare
+2026-05-30,POS DEBIT - H&M Clothing,22.58,Shopping
+2026-05-29,Ticketmaster Concert #908,193.84,Entertainment
+2026-05-29,Disney+ Subscription STORE,13.99,Entertainment
+2026-05-28,Target Department Store STORE,129.59,Shopping
+2026-05-28,POS DEBIT - AMC Theatres Movie Ticket,20.16,Entertainment
+2026-05-27,ConEdison Electric Power #536,169.2,Bills & Utilities
+2026-05-26,Amazon.com Purchase #654,115.14,Shopping
+2026-05-26,Amazon.com Purchase STORE,123.04,Shopping
+2026-05-25,STATE FARM CAR INSURANCE,159.61,Bills & Utilities
+2026-05-25,EBAY ONLINE PURCHASE,61.89,Shopping
+2026-05-24,Whole Foods Market,142.96,Food & Dining
+2026-05-24,POS DEBIT - Lyft Ride,32.86,Transportation
+2026-05-23,CVS PHARMACY STORE,37.73,Healthcare
+2026-05-20,Domino's Pizza #332,29.06,Food & Dining
+2026-05-20,ZARA APPAREL,84.66,Shopping
+2026-05-20,POS DEBIT - Netflix Monthly Subscription,17.45,Entertainment
+2026-05-19,National Grid Natural Gas STORE,40.96,Bills & Utilities
+2026-05-19,Best Buy Electronics STORE,110.57,Shopping
+2026-05-19,ConEdison Electric Power STORE,81.24,Bills & Utilities
+2026-05-18,BP GAS STATION,32.92,Transportation
+2026-05-18,EZPass Toll Charge STORE,22.48,Transportation
+2026-05-18,Netflix Monthly Subscription,18.15,Entertainment
+2026-05-17,POS DEBIT - Netflix Monthly Subscription,19.88,Entertainment
+2026-05-16,Vision Care Eye Exam #309,89.96,Healthcare
+2026-05-14,TICKETMASTER CONCERT,216.94,Entertainment
+2026-05-13,Comcast Xfinity Internet #657,57.36,Bills & Utilities
+2026-05-13,H&M CLOTHING,59.4,Shopping
+2026-05-13,Monthly Apartment Rent Payment #823,984.55,Bills & Utilities
+2026-05-12,Doctor Office Visit Copay STORE,46.69,Healthcare
+2026-05-12,Chevron Gas Station,44.98,Transportation
+2026-05-12,Quest Diagnostics Lab STORE,72.54,Healthcare
+2026-05-12,Steam Games Purchase STORE,38.95,Entertainment
+2026-05-12,National Grid Natural Gas #701,49.1,Bills & Utilities
+2026-05-11,CITY WATER UTILITY,72.81,Bills & Utilities
+2026-05-11,APPLE STORE ACCESSORIES,75.52,Shopping
+2026-05-10,CONEDISON ELECTRIC POWER,63.13,Bills & Utilities
+2026-05-10,Ticketmaster Concert,154.22,Entertainment
+2026-05-10,Uber Eats Order STORE,41.78,Food & Dining
+2026-05-10,H&M Clothing #710,28.19,Shopping
+2026-05-10,IKEA Home Goods STORE,31.25,Shopping
+2026-05-09,Walgreens Health & Wellness,45.79,Healthcare
+2026-05-08,POS DEBIT - Walmart Supercenter,113.45,Shopping
+2026-05-08,Netflix Monthly Subscription,15.54,Entertainment
+2026-05-06,BP GAS STATION,20.05,Transportation
+2026-05-06,IKEA HOME GOODS,31.92,Shopping
+2026-05-06,TARGET DEPARTMENT STORE,126.82,Shopping
+2026-05-06,POS DEBIT - Netflix Monthly Subscription,17.95,Entertainment
+2026-05-05,MTA Subway Transit Card,12.43,Transportation
+2026-05-05,POS DEBIT - Chipotle Mexican Grill,10.25,Food & Dining
+2026-05-04,Amtrak Train Ticket #664,96.38,Transportation
+2026-05-04,APPLE STORE ACCESSORIES,159.04,Shopping
+2026-05-04,POS DEBIT - Target Department Store,119.51,Shopping
+2026-05-04,NATIONAL GRID NATURAL GAS,101.06,Bills & Utilities
+2026-05-03,POS DEBIT - MTA Subway Transit Card,12.63,Transportation
+2026-05-03,POS DEBIT - Vision Care Eye Exam,124.72,Healthcare
+2026-05-03,Uber Trip,39.22,Transportation
+2026-05-03,Steam Games Purchase,14.55,Entertainment
+2026-05-03,POS DEBIT - Best Buy Electronics,56.05,Shopping
+2026-05-02,POS DEBIT - Local Bowling Alley,36.26,Entertainment
+2026-05-02,Shell Oil Station #566,45.45,Transportation
+2026-05-02,City Water Utility #358,55.42,Bills & Utilities
+2026-05-02,State Farm Car Insurance #154,111.52,Bills & Utilities
+2026-05-01,Auto Repair Shop #573,220.91,Transportation
+2026-04-30,POS DEBIT - Uber Trip,19.31,Transportation
+2026-04-30,Zara Apparel STORE,84.54,Shopping
+2026-04-30,Dunkin' Donuts STORE,6.54,Food & Dining
+2026-04-30,POS DEBIT - eBay Online Purchase,42.87,Shopping
+2026-04-29,Auto Repair Shop STORE,133.5,Transportation
+2026-04-29,AMC Theatres Movie Ticket STORE,20.76,Entertainment
+2026-04-28,POS DEBIT - Uber Eats Order,31.35,Food & Dining
+2026-04-27,Uber Eats Order,36.58,Food & Dining
+2026-04-26,Dental Care Clinic Copay #306,79.06,Healthcare
+2026-04-24,POS DEBIT - Auto Repair Shop,237.59,Transportation
+2026-04-23,Ticketmaster Concert,129.41,Entertainment
+2026-04-23,MCDONALD'S,11.84,Food & Dining
+2026-04-21,National Grid Natural Gas,88.15,Bills & Utilities
+2026-04-21,Dunkin' Donuts STORE,11.19,Food & Dining
+2026-04-19,POS DEBIT - Spotify Music Premium,13.52,Entertainment
+2026-04-19,Netflix Monthly Subscription STORE,16.61,Entertainment
+2026-04-18,Walmart Supercenter #464,86.62,Shopping
+2026-04-18,Shell Oil Station #693,45.18,Transportation
+2026-04-18,City Water Utility STORE,62.06,Bills & Utilities
+2026-04-17,Apple Store Accessories #689,56.75,Shopping
+2026-04-17,POS DEBIT - Vision Care Eye Exam,93.7,Healthcare
+2026-04-17,POS DEBIT - Doctor Office Visit Copay,37.71,Healthcare
+2026-04-17,POS DEBIT - Starbucks Coffee,6.9,Food & Dining
+2026-04-16,SPOTIFY MUSIC PREMIUM,13.99,Entertainment
+2026-04-16,AUTO REPAIR SHOP,299.4,Transportation
+2026-04-16,POS DEBIT - Whole Foods Market,105.74,Food & Dining
+2026-04-15,Uber Eats Order #482,39.82,Food & Dining
+2026-04-15,Whole Foods Market STORE,78.41,Food & Dining
+2026-04-14,AUTO REPAIR SHOP,128.41,Transportation
+2026-04-13,POS DEBIT - Vision Care Eye Exam,129.09,Healthcare
+2026-04-12,AMC Theatres Movie Ticket STORE,30.43,Entertainment
+2026-04-12,Steam Games Purchase,37.11,Entertainment
+2026-04-12,Disney+ Subscription STORE,13.99,Entertainment
+2026-04-11,Monthly Apartment Rent Payment #783,875.49,Bills & Utilities
+2026-04-11,AT&T Wireless Mobile Bill STORE,104.17,Bills & Utilities
+2026-04-11,ConEdison Electric Power,82.51,Bills & Utilities
+2026-04-11,POS DEBIT - Local Diner & Cafe,29.55,Food & Dining
+2026-04-10,Walmart Supercenter STORE,38.59,Shopping
+2026-04-10,POS DEBIT - Amazon.com Purchase,18.56,Shopping
+2026-04-10,State Farm Car Insurance,199.08,Bills & Utilities
+2026-04-09,Apple Store Accessories STORE,113.8,Shopping
+2026-04-08,Amazon.com Purchase,34.39,Shopping
+2026-04-08,STARBUCKS COFFEE,8.32,Food & Dining
+2026-04-08,POS DEBIT - Shell Oil Station,48.13,Transportation
+2026-04-08,Comcast Xfinity Internet STORE,68.57,Bills & Utilities
+2026-04-08,Zara Apparel STORE,87.92,Shopping
+2026-04-08,Subway Sandwiches #583,13.96,Food & Dining
+2026-04-07,Monthly Apartment Rent Payment #591,1006.27,Bills & Utilities
+2026-04-07,NATIONAL GRID NATURAL GAS,102.5,Bills & Utilities
+2026-04-06,AMC Theatres Movie Ticket STORE,34.1,Entertainment
+2026-04-06,MTA Subway Transit Card STORE,15.98,Transportation
+2026-04-06,Chevron Gas Station #811,47.52,Transportation
+2026-04-06,POS DEBIT - Quest Diagnostics Lab,115.29,Healthcare
+2026-04-05,Local Bowling Alley STORE,33.35,Entertainment
+2026-04-05,POS DEBIT - Amtrak Train Ticket,115.09,Transportation
+2026-04-05,POS DEBIT - Dunkin' Donuts,12.13,Food & Dining
+2026-04-04,POS DEBIT - Monthly Apartment Rent Payment,901.02,Bills & Utilities
+2026-04-04,Quest Diagnostics Lab,53.46,Healthcare
+2026-04-04,POS DEBIT - Steam Games Purchase,31.08,Entertainment
+2026-04-04,POS DEBIT - Disney+ Subscription,13.99,Entertainment
+2026-04-04,EZPass Toll Charge STORE,8.32,Transportation
+2026-04-04,POS DEBIT - eBay Online Purchase,11.12,Shopping
+2026-04-03,H&M Clothing #336,27.53,Shopping
+2026-04-03,Walgreens Health & Wellness,24.02,Healthcare
+2026-04-02,Dunkin' Donuts STORE,12.65,Food & Dining
+2026-04-02,POS DEBIT - AMC Theatres Movie Ticket,18.82,Entertainment
+2026-04-01,Chipotle Mexican Grill,13.58,Food & Dining
+2026-04-01,Apple Store Accessories,256.92,Shopping
+2026-04-01,MTA Subway Transit Card #273,16.3,Transportation
+2026-04-01,POS DEBIT - Amazon.com Purchase,145.68,Shopping
+2026-03-31,H&M Clothing,51.1,Shopping
+2026-03-31,AMC Theatres Movie Ticket #644,27.46,Entertainment
+2026-03-30,Sweetgreen Salad #115,17.8,Food & Dining
+2026-03-29,POS DEBIT - McDonald's,16.15,Food & Dining
+2026-03-29,ConEdison Electric Power #230,121.19,Bills & Utilities
+2026-03-29,Dental Care Clinic Copay STORE,51.31,Healthcare
+2026-03-29,Doctor Office Visit Copay #343,40.12,Healthcare
+2026-03-29,H&M CLOTHING,27.77,Shopping
+2026-03-28,SPOTIFY MUSIC PREMIUM,16.91,Entertainment
+2026-03-27,Netflix Monthly Subscription STORE,16.3,Entertainment
+2026-03-27,POS DEBIT - Uber Trip,25.87,Transportation
+2026-03-26,Local Diner & Cafe STORE,12.28,Food & Dining
+2026-03-26,AT&T WIRELESS MOBILE BILL,59.86,Bills & Utilities
+2026-03-26,Spotify Music Premium #309,14.71,Entertainment
+2026-03-26,Quest Diagnostics Lab STORE,89.53,Healthcare
+2026-03-26,Lyft Ride STORE,33.72,Transportation
+2026-03-25,Monthly Apartment Rent Payment STORE,961.23,Bills & Utilities
+2026-03-25,Hulu Streaming #636,14.99,Entertainment
+2026-03-25,POS DEBIT - Uber Eats Order,24.69,Food & Dining
+2026-03-23,POS DEBIT - Monthly Apartment Rent Payment,1374.86,Bills & Utilities
+2026-03-23,POS DEBIT - Zara Apparel,94.45,Shopping
+2026-03-23,Best Buy Electronics STORE,40.08,Shopping
+2026-03-22,Domino's Pizza STORE,16.77,Food & Dining
+2026-03-22,CVS Pharmacy Store #888,39.12,Healthcare
+2026-03-22,Doctor Office Visit Copay STORE,37.74,Healthcare
+2026-03-21,AMTRAK TRAIN TICKET,52.99,Transportation
+2026-03-21,POS DEBIT - City Water Utility,33.96,Bills & Utilities
+2026-03-21,DISNEY+ SUBSCRIPTION,13.99,Entertainment
+2026-03-21,AMC THEATRES MOVIE TICKET,24.96,Entertainment
+2026-03-20,ZARA APPAREL,35.84,Shopping
+2026-03-20,STATE FARM CAR INSURANCE,206.44,Bills & Utilities
+2026-03-20,EZPass Toll Charge #999,19.68,Transportation
+2026-03-19,Walmart Supercenter #983,118.36,Shopping
+2026-03-16,Lyft Ride #531,35.83,Transportation
+2026-03-15,DISNEY+ SUBSCRIPTION,13.99,Entertainment
+2026-03-14,Domino's Pizza STORE,30.92,Food & Dining
+2026-03-14,BEST BUY ELECTRONICS,118.84,Shopping
+2026-03-14,POS DEBIT - H&M Clothing,61.96,Shopping
+2026-03-13,POS DEBIT - Dunkin' Donuts,6.1,Food & Dining
+2026-03-12,AMC Theatres Movie Ticket STORE,20.52,Entertainment
+2026-03-12,STEAM GAMES PURCHASE,16.95,Entertainment
+2026-03-11,Subway Sandwiches #435,15.31,Food & Dining
+2026-03-11,Walgreens Health & Wellness #827,12.54,Healthcare
+2026-03-11,Auto Repair Shop,104.6,Transportation
+2026-03-10,Dental Care Clinic Copay #177,79.1,Healthcare
+2026-03-10,MTA Subway Transit Card #872,11.64,Transportation
+2026-03-10,STARBUCKS COFFEE,10.99,Food & Dining
+2026-03-10,NETFLIX MONTHLY SUBSCRIPTION,15.84,Entertainment
+2026-03-09,AT&T Wireless Mobile Bill,71.54,Bills & Utilities
+2026-03-09,POS DEBIT - MTA Subway Transit Card,21.65,Transportation
+2026-03-08,AT&T Wireless Mobile Bill STORE,103.32,Bills & Utilities
+2026-03-08,Shell Oil Station,66.98,Transportation
+2026-03-08,POS DEBIT - Best Buy Electronics,238.71,Shopping
+2026-03-07,AT&T Wireless Mobile Bill STORE,56.44,Bills & Utilities
+2026-03-05,AUTO REPAIR SHOP,257.48,Transportation
+2026-03-05,Trader Joe's Grocery STORE,84.58,Food & Dining
+2026-03-05,McDonald's STORE,16.77,Food & Dining
+2026-03-04,Best Buy Electronics,63.63,Shopping
+2026-03-03,Steam Games Purchase,25.16,Entertainment
+2026-03-03,SPOTIFY MUSIC PREMIUM,15.48,Entertainment
+2026-03-02,Whole Foods Market STORE,141.9,Food & Dining
+2026-03-01,Dunkin' Donuts,10.58,Food & Dining
+2026-03-01,Domino's Pizza STORE,30.92,Food & Dining
+2026-03-01,Sweetgreen Salad STORE,13.62,Food & Dining
+2026-02-28,Amazon.com Purchase #950,43.19,Shopping
+2026-02-27,STEAM GAMES PURCHASE,29.4,Entertainment
+2026-02-27,LYFT RIDE,31.18,Transportation
+2026-02-26,POS DEBIT - Amazon.com Purchase,16.8,Shopping
+2026-02-26,Monthly Apartment Rent Payment #517,1000.12,Bills & Utilities
+2026-02-26,State Farm Car Insurance #918,169.47,Bills & Utilities
+2026-02-25,H&M CLOTHING,18.74,Shopping
+2026-02-25,POS DEBIT - DoorDash Food Delivery,30.57,Food & Dining
+2026-02-23,Monthly Apartment Rent Payment,888.11,Bills & Utilities
+2026-02-22,Comcast Xfinity Internet #781,80.82,Bills & Utilities
+2026-02-22,BP Gas Station,23.3,Transportation
+2026-02-22,City Water Utility STORE,55.64,Bills & Utilities
+2026-02-22,POS DEBIT - Ticketmaster Concert,173.1,Entertainment
+2026-02-21,Walmart Supercenter #188,121.51,Shopping
+2026-02-21,POS DEBIT - State Farm Car Insurance,119.5,Bills & Utilities
+2026-02-20,PlayStation Network Store STORE,62.92,Entertainment
+2026-02-20,H&M CLOTHING,70.58,Shopping
+2026-02-20,Hulu Streaming #809,14.99,Entertainment
+2026-02-19,ZARA APPAREL,70.29,Shopping
+2026-02-19,POS DEBIT - eBay Online Purchase,31.46,Shopping
+2026-02-19,POS DEBIT - Amtrak Train Ticket,97.01,Transportation
+2026-02-18,IKEA Home Goods #558,159.83,Shopping
+2026-02-17,Whole Foods Market,69.99,Food & Dining
+2026-02-17,WALGREENS HEALTH & WELLNESS,16.99,Healthcare
+2026-02-17,POS DEBIT - Dental Care Clinic Copay,86.7,Healthcare
+2026-02-17,PlayStation Network Store #378,60.2,Entertainment
+2026-02-16,Zara Apparel,94.11,Shopping
+2026-02-16,Walgreens Health & Wellness,19.45,Healthcare
+2026-02-16,Netflix Monthly Subscription,17.39,Entertainment
+2026-02-16,Apple Store Accessories #418,126.32,Shopping
+2026-02-16,TRADER JOE'S GROCERY,59.0,Food & Dining
+2026-02-15,AMTRAK TRAIN TICKET,76.79,Transportation
+2026-02-14,STEAM GAMES PURCHASE,29.84,Entertainment
+2026-02-12,Trader Joe's Grocery,69.08,Food & Dining
+2026-02-12,POS DEBIT - Amtrak Train Ticket,84.43,Transportation
+2026-02-11,Dental Care Clinic Copay #154,85.75,Healthcare
+2026-02-11,POS DEBIT - H&M Clothing,39.43,Shopping
+2026-02-10,Apple Store Accessories STORE,98.73,Shopping
+2026-02-10,POS DEBIT - H&M Clothing,32.88,Shopping
+2026-02-10,POS DEBIT - eBay Online Purchase,48.64,Shopping
+2026-02-10,EZPass Toll Charge,17.85,Transportation
+2026-02-09,POS DEBIT - Walmart Supercenter,94.49,Shopping
+2026-02-09,Hulu Streaming,14.99,Entertainment
